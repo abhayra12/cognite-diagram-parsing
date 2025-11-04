@@ -1,0 +1,57 @@
+
+# Virtual environments
+venv/
+.venv/
+
+# Byte-compiled / cache
+__pycache__/
+*.py[cod]
+
+# C extensions
+*.so
+
+# Distribution / packaging
+*.egg
+*.egg-info/
+
+# Environment files
+.env
+.env.*
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Notebook outputs
+output/
+
+# macOS
+.DS_Store
+
+# Logs
+*.log
+
+# IDEs
+.idea/
+.vscode/
+
+# Python
+*.pyc
+
+# Coverage
+coverage/
+htmlcov/
+
+# Databases
+*.sqlite3
+*.db
+
+# Windows
+Thumbs.db
+desktop.ini
+
+# OneDrive temp files
+~$*
+
+# Sensitive files
+credentials.json
+
